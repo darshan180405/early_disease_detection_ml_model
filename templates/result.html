@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #43cea2, #185a9d);
+            text-align: center;
+            color: white;
+        }
+
+        .box {
+            margin-top: 100px;
+        }
+
+        .result {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #00ffcc;
+        }
+
+        .bad {
+            color: red;
+        }
+
+        a {
+            color: yellow;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+
+<h1>Prediction Result</h1>
+
+<div class="result {% if 'Disease' in prediction %}bad{% else %}good{% endif %}">
+    {{ prediction }}
+</div>
+
+<p>{{ info }}</p>
+
+<a href="/analysis" target="_blank">🔍 View Model Analysis</a>
+
+</div>
+
+</body>
+</html>
